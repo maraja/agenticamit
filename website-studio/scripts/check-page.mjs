@@ -26,7 +26,7 @@ if(!Array.isArray(separate)||separate.some(pair=>!Array.isArray(pair)||pair.leng
 const out = resolve(output);
 mkdirSync(out, {recursive:true});
 if (readdirSync(out).length) throw Error('Choose a new or empty output folder');
-const browser = await chromium.launch();
+const browser = await chromium.launch(process.env.STUDIO_BROWSER_CHANNEL ? {channel:process.env.STUDIO_BROWSER_CHANNEL} : {});
 const runs = [];
 try {
   for (const width of widths) {
@@ -94,8 +94,11 @@ try {
         try {
           await page.addScriptTag({path:axe});
           entry.axe=await page.evaluate(async()=>{
-            const a=await window.axe.run(document,{runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}});
-            return {violations:a.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.length})),needsReview:a.incomplete.map(i=>i.id)};
+            // Chrome blocks the scanner's duplicate XHR for linked CSS on file URLs.
+            // The page's own load errors still go to the listeners above.
+            const local=location.protocol==='file:';
+            const a=await window.axe.run(document,{...(local?{preload:false}:{}),runOnly:{type:'tag',values:['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']}});
+            return {preloadDisabled:local,violations:a.violations.map(v=>({id:v.id,impact:v.impact,nodes:v.nodes.length})),needsReview:a.incomplete.map(i=>i.id)};
           });
           if(entry.axe.violations.length) entry.errors.push('Review axe violations');
         } catch { entry.axe='could not run'; entry.warnings.push('axe-core could not run'); }

@@ -1,4 +1,4 @@
 interface:
   display_name: "Website Studio"
   short_description: "Design distinctive sites, scroll stories and interactions"
-  default_prompt: "Use $website-studio to build a responsive site around my audience, compare distinct layouts and refine the working result before showing it to me."
+  default_prompt: "Use $website-studio to build a responsive site around my audience, compare distinct layouts, test a correction and verify the outcome before showing it to me."

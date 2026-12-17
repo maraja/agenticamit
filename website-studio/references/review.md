@@ -20,7 +20,7 @@ For comparable local builds, use [the comparison tool](review.md#compare-local-p
 
 ## Compare local pages
 
-With local Playwright and Chromium, run from a project directory or set `STUDIO_MODULES` to its absolute `node_modules` folder. Use a fresh folder outside the public site and only inputs safe to photograph.
+For any of the three browser scripts, set `STUDIO_BROWSER_CHANNEL=chrome` to use installed Chrome when the Playwright Chromium binary is unavailable. Leave it unset for bundled Chromium. For local file URLs the axe scan skips its separate asset preload because browsers can block repeated CSS reads. Check the served build as well when linked styles matter. With local Playwright and Chromium, run from a project directory or set `STUDIO_MODULES` to its absolute `node_modules` folder. Use a fresh folder outside the public site and only inputs safe to photograph.
 
 ```sh
 node "$S/scripts/compare.mjs" "$WORK/directions" "Agenda" ./agenda.html "Floor plan" ./map.html
@@ -66,6 +66,8 @@ The optional check compares visible CSS rectangles in the initial state, includi
 For source-level pattern checks run `node "$S/assets/hallmark/scripts/sloplint.mjs" /absolute/path/to/page --scope page --json` from scratch. Choose `app` or `component` scope where applicable. Treat results as leads. Inspect the browser for false positives. Never change a brand or add meaningless metadata to appease a style rule. Optionally run `--before` and later `--kept` in the same scratch directory to compare retained content. Use the same target pathname for both versions inside a separate scratch directory for each site. Keep originals intact and verify the retained behavior directly. The optional `--render` path requires compatible Chrome and Puppeteer. The bundled browser sweep is independent.
 
 ## Check the consequence independently
+
+Use the [decision test](decision.md#verify-the-decision) as part of the steps here. For comparisons name the intervention and match inputs, capabilities and starting state. For a recorded build keep before, changed and corrected views alongside the expected result.
 
 Use a known input and predict the result from the brief, source data or an independent calculation. Then change the input, reverse it and verify the real output. Two views can agree because they share the same stale state.
 

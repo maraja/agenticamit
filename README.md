@@ -4,7 +4,9 @@
 
 A Codex skill for building websites around a visitor’s real decision. It covers art direction, responsive layouts, interaction, cinematic scrolling, accessibility checks and optional production logging.
 
-[Read the playbook](website-studio/SKILL.md) · [See the sources and licenses](website-studio/references/sources.md) · [Get the version shown in Video 36](https://github.com/maraja/agenticamit/releases/tag/video-36)
+[Download the latest skill](https://github.com/maraja/agenticamit/releases/latest/download/website-studio.zip) · [Read the playbook](website-studio/SKILL.md) · [See the sources and licenses](website-studio/references/sources.md) · [Get the version shown in Video 36](https://github.com/maraja/agenticamit/releases/tag/video-36)
+
+The update after filming adds [decision and typography checks](website-studio/references/decision.md) informed by Charles Liu’s design lessons. Test a correction and verify its outcome. For the exact version used on camera, choose the Video 36 release.
 
 ### Install in Codex
 

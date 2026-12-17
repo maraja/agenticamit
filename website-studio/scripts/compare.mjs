@@ -23,7 +23,7 @@ try {({chromium}=require('playwright'))}catch{throw Error('Use a project with Pl
 const out=resolve(dest);
 mkdirSync(out,{recursive:true});
 if(readdirSync(out).length)throw Error('Choose an empty output folder');
-const browser=await chromium.launch();
+const browser=await chromium.launch(process.env.STUDIO_BROWSER_CHANNEL ? {channel:process.env.STUDIO_BROWSER_CHANNEL} : {});
 const results=[], sizes=[['Phone',390,844],['Desktop',1280,800]];
 try {
  for (const [layout,width,height] of sizes){

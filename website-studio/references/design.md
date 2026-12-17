@@ -6,7 +6,7 @@ Read the existing work before making a style choice. Check design guidance, comp
 
 Complete these five lines in working notes. Each should help settle a design decision.
 
-- **Product** — Who arrives in what situation, what must they decide and how will they know the outcome?
+- **Product** — Who arrives in what situation, which facts let them decide, where might they err and how will they know the outcome?
 - **Character** — Two or three concrete qualities and one implication. “Brisk, local, slightly irreverent” might mean direct verbs and a handwritten daily correction. “Modern” says little about a design.
 - **World** — Source material, tools or conventions native to this subject. A software product may have its own unmistakable data, workflow or vocabulary. Choose details you can substantiate.
 - **Focal moments** — What deserves the most attention on entry? What matters after a selection, scroll or action?
@@ -23,6 +23,8 @@ Map each part of the journey to a visitor's question. Preserve orientation with 
 | Does it solve my problem? | Let visitors try one representative input and inspect the result. | Preserve edits, explain limits before an account step, show recovery on failure. |
 | Which exception needs me? | Put the prioritized queue and active scope first. Keep units and recency beside values. | Inspect, act, undo where feasible and return to the same filter and scroll position. |
 | Can I trust this studio? | Lead with a project, its constraint and a concrete decision. | Open the case, move between works and make a relevant inquiry with context intact. |
+
+Test the hardest choice with [one predicted correction](decision.md#define-a-result-someone-can-check). Keep this in the five working lines.
 
 ## Invent different ways in
 
@@ -72,7 +74,7 @@ Inspect the smallest version with all motion stopped, then the large version at 
 - Let one or two focal moments carry richness. Give ordinary controls a stable family. Translate the chosen world into materials, typographic proportions, alignment, image treatment and feedback. A motif earns a second use by providing orientation or meaning. Avoid scattering unrelated badges, artificial wear, glass, arbitrary accent words or animation to signal taste.
 - Default to the product's own type or a considered sans. Reserve expressive display lettering for a reason the brief can defend. Avoid habitual display serifs and italic emphasis. Match measure and leading to the actual content. Use tabular figures for changing values and reserve width where state changes. Check fallbacks and enlarged text.
 - Establish semantic roles for surfaces, primary and secondary text, borders, focus, accent and status. Concentrate contrast around the decision. Use clear spacing groups and common baselines. Let gutters grow on a wide screen. Use responsive tracks that can actually shrink. Confirm color contrast in each supported mode.
-- Give each word and repeated treatment a job. Write labels from the subject's vocabulary and the action's true consequence. Replace abstract claims with specific evidence. Cut canned headings, ornamental icons on every line, invented counts and dead navigation. Respect provenance and terms for every third-party asset.
+- Give each word and repeated treatment a job. Write labels from the subject's vocabulary and the action's true consequence. Replace abstract claims with specific evidence. Use the [real-text checks](decision.md#design-for-real-text) for selection shifts, small labels, narrow copy and ambiguous truncation. Cut canned headings, ornamental icons on every line, invented counts and dead navigation. Respect provenance and terms for every third-party asset.
 - Prototype the highest-risk relationship first. Trace the primary input through the changed display to a useful result. Change it twice and reverse it. Support keyboard and non-drag alternatives, recover from errors and preserve the user's effort. Then finish the complete journey and run the [first-draft review](review.md).
 
 Set gaps by relationship. Keep labels closer to their values than to adjacent groups. Align columns when people compare. Derive breakpoints from collisions in the actual content. Plan when columns become rows and how to maintain context. Try 45–75 characters per line for longer prose. Let phone crops, asset dimensions and fallback type inform the layout early. Never let color or motion be the only clue.

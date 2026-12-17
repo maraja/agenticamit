@@ -14,7 +14,7 @@ const {chromium}=req('playwright')
 const out=resolve(folder)
 mkdirSync(out,{recursive:true})
 if(readdirSync(out).length)throw Error('Use a new or empty output folder')
-const browser=await chromium.launch()
+const browser=await chromium.launch(process.env.STUDIO_BROWSER_CHANNEL ? {channel:process.env.STUDIO_BROWSER_CHANNEL} : {})
 const results=[]
 try{
  for(const [width,height] of [[390,844],[1280,800]]) for(const reduced of [false,true]){
