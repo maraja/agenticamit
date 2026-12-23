@@ -1,5 +1,17 @@
 # Agentic Amit
 
+## Free prompts from my videos
+
+| Prompt | What it does |
+|---|---|
+| [AUDIT](free-prompts/AUDIT.md) | Checks your own app for seven holes |
+| [EDIT](free-prompts/EDIT.md) | Sets up Claude to edit your videos, in five prompts |
+| [LAUNCH](free-prompts/LAUNCH.md) | Ten things to check before you share your site |
+| [RULES](free-prompts/RULES.md) | A fill-in template for asking AI for something |
+| [SETUP](free-prompts/SETUP.md) | Writes your Claude instructions with you |
+
+Looking for BUILD? That's [Before You Build](https://github.com/maraja/before-you-build).
+
 ## Website Studio
 
 A Codex skill for building websites around a visitor’s real decision. It covers art direction, responsive layouts, interaction, cinematic scrolling, accessibility checks and optional production logging.
